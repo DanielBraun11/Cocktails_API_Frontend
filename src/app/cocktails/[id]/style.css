@@ -1,0 +1,23 @@
+.CocktailDetail {
+    padding: 24px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.CocktailDetail img {
+    width: 300px;
+    border-radius: 6px;
+}
+
+.CocktailDetail h1 {
+    margin-bottom: 8px;
+}
+
+.CocktailDetail h3 {
+    margin-top: 16px;
+    margin-bottom: 4px;
+}
+
+.CocktailDetail ul {
+    padding-left: 20px;
+}
